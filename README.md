@@ -133,29 +133,6 @@ python main_debugged.py
 2. Type: "What are the top 5 products by sales?"
 3. Get instant AI-powered insights!
 
----
-
-## 📁 Project Structure
-
-```
-sales-ai-assistant/
-├── main_auto.py              # Auto-detecting model backend ⭐
-├── main_debugged.py          # Production-ready backend
-├── main_streaming.py         # Streaming version
-├── index.html                # Frontend UI
-├── sale.db                   # Your SQLite database
-├── sessions.db               # Session storage (auto-created)
-├── .env                      # Environment variables
-├── requirements.txt          # Python dependencies
-├── logs/                     # Application logs
-│   └── app.log
-├── README.md                 # This file
-└── docs/                     # Documentation
-    ├── BUG_ANALYSIS.md
-    ├── TROUBLESHOOTING.md
-    ├── CLIENT_MODE_GUIDE.md
-    └── UI_IMPROVEMENTS.md
-```
 
 ---
 
