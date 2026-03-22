@@ -1,0 +1,1082 @@
+2026-03-21 22:23:59 - main - INFO - Sessions database initialized
+2026-03-21 22:23:59 - main - INFO - Logs database initialized
+2026-03-21 22:24:00 - main - INFO - All databases initialized successfully
+2026-03-21 22:24:00 - main - INFO - LLM initialized successfully
+2026-03-21 22:24:00 - main - INFO - LangGraph workflow built successfully
+2026-03-21 22:24:00 - main - INFO - ══════════════════════════════════════════════════════════════════════
+2026-03-21 22:24:00 - main - INFO - 🚀 SALES AI ASSISTANT v4.0 - ENTERPRISE STARTUP
+2026-03-21 22:24:00 - main - INFO - ══════════════════════════════════════════════════════════════════════
+2026-03-21 22:24:00 - main - INFO - Database: data/sales.db
+2026-03-21 22:24:00 - main - INFO - Sessions DB: data/sessions.db
+2026-03-21 22:24:00 - main - INFO - Logs DB: data/logs.db
+2026-03-21 22:24:00 - main - INFO - Server: http://localhost:8000
+2026-03-21 22:24:00 - main - INFO - Docs: http://localhost:8000/docs
+2026-03-21 22:24:00 - main - INFO - ══════════════════════════════════════════════════════════════════════
+2026-03-21 22:24:36 - main - INFO - Processing: 2 product name...
+2026-03-21 22:24:37 - main - INFO - [1/4] Generating SQL query...
+2026-03-21 22:24:37 - main - ERROR - SQL Generation Error: 'question'
+2026-03-21 22:24:37 - main - ERROR - Processing Error: 'errors'
+2026-03-21 22:24:38 - main - ERROR - Error logged: processing_error - 'errors'
+2026-03-21 22:32:01 - main - INFO - Shutting down Sales AI Assistant...
+2026-03-21 22:37:46 - main - INFO - Sessions database initialized
+2026-03-21 22:37:47 - main - INFO - Logs database initialized
+2026-03-21 22:37:47 - main - INFO - All databases initialized successfully
+2026-03-21 22:37:50 - main - INFO - LLM initialized successfully
+2026-03-21 22:37:50 - main - INFO - LangGraph workflow built successfully
+2026-03-21 22:37:51 - main - INFO - ══════════════════════════════════════════════════════════════════════
+2026-03-21 22:37:51 - main - INFO - 🚀 SALES AI ASSISTANT v4.0 - ENTERPRISE STARTUP
+2026-03-21 22:37:51 - main - INFO - ══════════════════════════════════════════════════════════════════════
+2026-03-21 22:37:51 - main - INFO - Database: data/sales.db
+2026-03-21 22:37:51 - main - INFO - Sessions DB: data/sessions.db
+2026-03-21 22:37:51 - main - INFO - Logs DB: data/logs.db
+2026-03-21 22:37:51 - main - INFO - Server: http://localhost:8000
+2026-03-21 22:37:51 - main - INFO - Docs: http://localhost:8000/docs
+2026-03-21 22:37:51 - main - INFO - ══════════════════════════════════════════════════════════════════════
+2026-03-21 22:37:54 - main - INFO - Session created: f0efb0cd-e5c... (voice=False)
+2026-03-21 22:37:54 - main - INFO - Session created: f87b1158-403... (voice=False)
+2026-03-21 22:37:54 - main - INFO - Session created: db3123fd-c3d... (voice=False)
+2026-03-21 22:37:55 - main - INFO - Session created: 6c4fce8b-253... (voice=False)
+2026-03-21 22:37:55 - main - INFO - Session created: 35ac7968-104... (voice=False)
+2026-03-21 22:37:56 - main - INFO - Session created: f24c5760-ff8... (voice=False)
+2026-03-21 22:38:53 - main - INFO - Processing: 5 product name...
+2026-03-21 22:38:53 - main - INFO - [1/4] Generating SQL query...
+2026-03-21 22:38:53 - main - ERROR - SQL Generation Error: 'question'
+2026-03-21 22:38:53 - main - ERROR - Processing Error: 'errors'
+2026-03-21 22:38:54 - main - ERROR - Error logged: processing_error - 'errors'
+2026-03-21 22:38:57 - main - INFO - Processing: 5 product name...
+2026-03-21 22:38:57 - main - INFO - [1/4] Generating SQL query...
+2026-03-21 22:38:57 - main - ERROR - SQL Generation Error: 'question'
+2026-03-21 22:38:57 - main - ERROR - Processing Error: 'errors'
+2026-03-21 22:38:57 - main - ERROR - Error logged: processing_error - 'errors'
+2026-03-21 22:39:42 - main - INFO - Shutting down Sales AI Assistant...
+2026-03-21 23:04:01 - __main__ - INFO - Sessions database initialized
+2026-03-21 23:04:01 - __main__ - INFO - Logs database initialized
+2026-03-21 23:04:01 - __main__ - INFO - All databases initialized successfully
+2026-03-21 23:04:01 - __main__ - INFO - LLM initialized successfully
+2026-03-21 23:04:01 - __main__ - INFO - LangGraph workflow built successfully
+2026-03-21 23:04:01 - __main__ - INFO - ══════════════════════════════════════════════════════════════════════
+2026-03-21 23:04:01 - __main__ - INFO - 🚀 SALES AI ASSISTANT v4.0 - ENTERPRISE STARTUP
+2026-03-21 23:04:01 - __main__ - INFO - ══════════════════════════════════════════════════════════════════════
+2026-03-21 23:04:01 - __main__ - INFO - Database: data/sales.db
+2026-03-21 23:04:01 - __main__ - INFO - Sessions DB: data/sessions.db
+2026-03-21 23:04:01 - __main__ - INFO - Logs DB: data/logs.db
+2026-03-21 23:04:01 - __main__ - INFO - Server: http://localhost:8000
+2026-03-21 23:04:01 - __main__ - INFO - Docs: http://localhost:8000/docs
+2026-03-21 23:04:01 - __main__ - INFO - ══════════════════════════════════════════════════════════════════════
+2026-03-21 23:04:02 - __main__ - INFO - Shutting down Sales AI Assistant...
+[2026-03-22 01:58:32] [INFO] Session database initialized
+[2026-03-22 01:58:32] [INFO] LLM initialized successfully
+[2026-03-22 01:58:32] [INFO] LangGraph workflow built successfully
+[2026-03-22 01:58:32] [INFO] ============================================================
+[2026-03-22 01:58:32] [INFO] 🚀 SALES AI ASSISTANT v3.1-FIXED
+[2026-03-22 01:58:32] [INFO] ============================================================
+[2026-03-22 01:58:32] [INFO] Database: sale.db
+[2026-03-22 01:58:32] [INFO] Sessions DB: sessions.db
+[2026-03-22 01:58:32] [INFO] Server: http://localhost:8000
+[2026-03-22 01:58:32] [INFO] Docs: http://localhost:8000/docs
+[2026-03-22 01:58:32] [INFO] ============================================================
+[2026-03-22 01:58:32] [INFO] 🐛 BUGS FIXED:
+[2026-03-22 01:58:32] [INFO]   ✓ LangGraph state using TypedDict
+[2026-03-22 01:58:32] [INFO]   ✓ Async/sync function compatibility
+[2026-03-22 01:58:32] [INFO]   ✓ SQL validation logic corrected
+[2026-03-22 01:58:32] [INFO]   ✓ Database connection pooling
+[2026-03-22 01:58:32] [INFO]   ✓ Error handling in graph nodes
+[2026-03-22 01:58:32] [INFO]   ✓ History context in prompts
+[2026-03-22 01:58:32] [INFO] ============================================================
+[2026-03-22 01:59:36] [INFO] Processing: 3 product name...
+[2026-03-22 01:59:36] [INFO] [1/4] Generating SQL query...
+[2026-03-22 01:59:39] [ERROR] SQL Generation Error: 404 models/gemini-2.0-flash-exp is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+[2026-03-22 01:59:40] [INFO] Message saved (u) in session stzczx-s...
+[2026-03-22 01:59:41] [INFO] Message saved (a) in session stzczx-s...
+[2026-03-22 01:59:41] [INFO] ✓ Completed: 3 product name...
+[2026-03-22 02:01:31] [INFO] Processing: 7 product name...
+[2026-03-22 02:01:31] [INFO] [1/4] Generating SQL query...
+[2026-03-22 02:01:34] [ERROR] SQL Generation Error: 404 models/gemini-2.0-flash-exp is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+[2026-03-22 02:01:34] [INFO] Message saved (u) in session stsd-acx...
+[2026-03-22 02:01:34] [INFO] Message saved (a) in session stsd-acx...
+[2026-03-22 02:01:34] [INFO] ✓ Completed: 7 product name...
+[2026-03-22 02:03:29] [INFO] Session created: db786ca8... (voice=False)
+[2026-03-22 02:03:35] [INFO] Processing: hii...
+[2026-03-22 02:03:35] [INFO] [1/4] Generating SQL query...
+[2026-03-22 02:03:38] [ERROR] SQL Generation Error: 404 models/gemini-2.0-flash-exp is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+[2026-03-22 02:03:38] [INFO] Message saved (u) in session db786ca8...
+[2026-03-22 02:03:38] [INFO] Message saved (a) in session db786ca8...
+[2026-03-22 02:03:38] [INFO] ✓ Completed: hii...
+[2026-03-22 02:07:04] [INFO] Session created: 5ede0687... (voice=False)
+[2026-03-22 02:19:10] [INFO] Session database initialized
+[2026-03-22 02:19:11] [INFO] LLM initialized successfully
+[2026-03-22 02:19:11] [INFO] LangGraph workflow built successfully
+[2026-03-22 02:19:36] [INFO] Session database initialized
+[2026-03-22 02:19:37] [INFO] LLM initialized successfully
+[2026-03-22 02:19:37] [INFO] LangGraph workflow built successfully
+[2026-03-22 02:19:38] [INFO] ============================================================
+[2026-03-22 02:19:38] [INFO] 🚀 SALES AI ASSISTANT v3.1-FIXED
+[2026-03-22 02:19:38] [INFO] ============================================================
+[2026-03-22 02:19:38] [INFO] Database: sale.db
+[2026-03-22 02:19:38] [INFO] Sessions DB: sessions.db
+[2026-03-22 02:19:38] [INFO] Server: http://localhost:8000
+[2026-03-22 02:19:38] [INFO] Docs: http://localhost:8000/docs
+[2026-03-22 02:19:38] [INFO] ============================================================
+[2026-03-22 02:19:38] [INFO] 🐛 BUGS FIXED:
+[2026-03-22 02:19:38] [INFO]   ✓ LangGraph state using TypedDict
+[2026-03-22 02:19:38] [INFO]   ✓ Async/sync function compatibility
+[2026-03-22 02:19:38] [INFO]   ✓ SQL validation logic corrected
+[2026-03-22 02:19:38] [INFO]   ✓ Database connection pooling
+[2026-03-22 02:19:38] [INFO]   ✓ Error handling in graph nodes
+[2026-03-22 02:19:38] [INFO]   ✓ History context in prompts
+[2026-03-22 02:19:38] [INFO] ============================================================
+[2026-03-22 02:19:56] [INFO] Session created: 6c00d75d... (voice=False)
+[2026-03-22 02:19:59] [INFO] Processing: hi...
+[2026-03-22 02:19:59] [INFO] [1/4] Generating SQL query...
+[2026-03-22 02:20:00] [ERROR] SQL Generation Error: Error calling model 'gemini-2.0-flash-exp' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-flash-exp is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+[2026-03-22 02:20:00] [INFO] Message saved (u) in session 6c00d75d...
+[2026-03-22 02:20:00] [INFO] Message saved (a) in session 6c00d75d...
+[2026-03-22 02:20:00] [INFO] ✓ Completed: hi...
+[2026-03-22 02:20:45] [INFO] Session database initialized
+[2026-03-22 02:20:46] [INFO] LLM initialized successfully
+[2026-03-22 02:20:46] [INFO] LangGraph workflow built successfully
+[2026-03-22 02:20:46] [INFO] ============================================================
+[2026-03-22 02:20:46] [INFO] 🚀 SALES AI ASSISTANT v3.1-FIXED
+[2026-03-22 02:20:46] [INFO] ============================================================
+[2026-03-22 02:20:46] [INFO] Database: sale.db
+[2026-03-22 02:20:46] [INFO] Sessions DB: sessions.db
+[2026-03-22 02:20:46] [INFO] Server: http://localhost:8000
+[2026-03-22 02:20:46] [INFO] Docs: http://localhost:8000/docs
+[2026-03-22 02:20:46] [INFO] ============================================================
+[2026-03-22 02:20:46] [INFO] 🐛 BUGS FIXED:
+[2026-03-22 02:20:46] [INFO]   ✓ LangGraph state using TypedDict
+[2026-03-22 02:20:46] [INFO]   ✓ Async/sync function compatibility
+[2026-03-22 02:20:46] [INFO]   ✓ SQL validation logic corrected
+[2026-03-22 02:20:46] [INFO]   ✓ Database connection pooling
+[2026-03-22 02:20:46] [INFO]   ✓ Error handling in graph nodes
+[2026-03-22 02:20:46] [INFO]   ✓ History context in prompts
+[2026-03-22 02:20:46] [INFO] ============================================================
+[2026-03-22 02:20:50] [INFO] Session created: 3963ef36... (voice=False)
+[2026-03-22 02:20:53] [INFO] Processing: hii...
+[2026-03-22 02:20:53] [INFO] [1/4] Generating SQL query...
+[2026-03-22 02:21:01] [INFO] Generated SQL: SELECT * FROM sales LIMIT 0...
+[2026-03-22 02:21:01] [INFO] [2/4] Validating SQL query...
+[2026-03-22 02:21:01] [INFO] ✓ SQL validation passed
+[2026-03-22 02:21:01] [INFO] [3/4] Executing database query...
+[2026-03-22 02:21:01] [INFO] ✓ Found 0 rows
+[2026-03-22 02:21:01] [INFO] [4/4] Generating insights...
+[2026-03-22 02:21:03] [INFO] ✓ Insights generated
+[2026-03-22 02:21:03] [INFO] Message saved (u) in session 3963ef36...
+[2026-03-22 02:21:03] [INFO] Message saved (a) in session 3963ef36...
+[2026-03-22 02:21:03] [INFO] ✓ Completed: hii...
+[2026-03-22 02:21:20] [INFO] Processing: 4 product name...
+[2026-03-22 02:21:20] [INFO] [1/4] Generating SQL query...
+[2026-03-22 02:21:22] [INFO] Generated SQL: SELECT DISTINCT material_description FROM sales LIMIT 4...
+[2026-03-22 02:21:22] [INFO] [2/4] Validating SQL query...
+[2026-03-22 02:21:22] [INFO] ✓ SQL validation passed
+[2026-03-22 02:21:22] [INFO] [3/4] Executing database query...
+[2026-03-22 02:21:22] [INFO] ✓ Found 4 rows
+[2026-03-22 02:21:22] [INFO] [4/4] Generating insights...
+[2026-03-22 02:21:28] [INFO] ✓ Insights generated
+[2026-03-22 02:21:28] [INFO] Message saved (u) in session 3963ef36...
+[2026-03-22 02:21:28] [INFO] Message saved (a) in session 3963ef36...
+[2026-03-22 02:21:28] [INFO] ✓ Completed: 4 product name...
+[2026-03-22 02:23:44] [INFO] Processing: hii...
+[2026-03-22 02:23:44] [INFO] [1/4] Generating SQL query...
+[2026-03-22 02:23:47] [ERROR] SQL Generation Error: Generated SQL is empty
+[2026-03-22 02:23:47] [INFO] Message saved (u) in session 6c00d75d...
+[2026-03-22 02:23:47] [INFO] Message saved (a) in session 6c00d75d...
+[2026-03-22 02:23:47] [INFO] ✓ Completed: hii...
+[2026-03-22 02:31:01] [INFO] Session database initialized
+[2026-03-22 02:31:02] [INFO] LLM initialized
+[2026-03-22 02:31:02] [INFO] ============================================================
+[2026-03-22 02:31:02] [INFO] 🚀 SALES AI ASSISTANT v4.0 - STREAMING
+[2026-03-22 02:31:02] [INFO] ============================================================
+[2026-03-22 02:31:02] [INFO] Database: sale.db
+[2026-03-22 02:31:02] [INFO] Server: http://localhost:8000
+[2026-03-22 02:31:02] [INFO] Features: Progressive streaming, graceful errors
+[2026-03-22 02:31:02] [INFO] ============================================================
+[2026-03-22 02:31:28] [INFO] Session created: 721e8514...
+[2026-03-22 02:31:48] [INFO] Session created: b1f47089...
+[2026-03-22 02:32:40] [INFO] Session created: bd9b1cf4...
+[2026-03-22 02:37:09] [INFO] Session database initialized
+[2026-03-22 02:37:10] [INFO] ✅ LLM initialized successfully
+[2026-03-22 02:37:10] [INFO] ✅ Workflow graph built
+[2026-03-22 02:37:20] [INFO] Session created: b0671d6a...
+[2026-03-22 02:37:21] [INFO] 📥 Received question: Show me sales by brand for this month
+[2026-03-22 02:37:22] [INFO] 🔹 Generating SQL for: Show me sales by brand for this month...
+[2026-03-22 02:37:22] [ERROR] SQL Generation Error: Error calling model 'gemini-2.0-flash-exp' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-flash-exp is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+Traceback (most recent call last):
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 3047, in _generate
+    response: GenerateContentResponse = self.client.models.generate_content(
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\models.py", line 5864, in generate_content
+    response = self._generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\models.py", line 4526, in _generate_content
+    response = self._api_client.request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\_api_client.py", line 1402, in request
+    response = self._request(http_request, http_options, stream=False)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\_api_client.py", line 1236, in _request
+    return retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\tenacity\__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\tenacity\__init__.py", line 371, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\tenacity\__init__.py", line 393, in <lambda>
+    self._add_action_func(lambda rs: rs.outcome.result())
+                                     ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\tenacity\__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\_api_client.py", line 1215, in _request_once
+    errors.APIError.raise_for_response(response)
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\errors.py", line 134, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\errors.py", line 159, in raise_error
+    raise ClientError(status_code, response_json, response)
+google.genai.errors.ClientError: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-flash-exp is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\main.py", line 253, in node_generate_sql
+    response = self.llm.invoke(prompt)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 2535, in invoke
+    return super().invoke(input, config, stop=stop, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 402, in invoke
+    self.generate_prompt(
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1149, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 958, in generate
+    self._generate_with_cache(
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1261, in _generate_with_cache
+    result = self._generate(
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 3051, in _generate
+    _handle_client_error(e, request)
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 145, in _handle_client_error
+    raise ChatGoogleGenerativeAIError(msg) from e
+langchain_google_genai.chat_models.ChatGoogleGenerativeAIError: Error calling model 'gemini-2.0-flash-exp' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-flash-exp is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+
+[2026-03-22 02:37:22] [ERROR] ❌ Errors occurred:
+SQL Generation Error: Error calling model 'gemini-2.0-flash-exp' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-flash-exp is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+Traceback (most recent call last):
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 3047, in _generate
+    response: GenerateContentResponse = self.client.models.generate_content(
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\models.py", line 5864, in generate_content
+    response = self._generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\models.py", line 4526, in _generate_content
+    response = self._api_client.request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\_api_client.py", line 1402, in request
+    response = self._request(http_request, http_options, stream=False)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\_api_client.py", line 1236, in _request
+    return retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\tenacity\__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\tenacity\__init__.py", line 371, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\tenacity\__init__.py", line 393, in <lambda>
+    self._add_action_func(lambda rs: rs.outcome.result())
+                                     ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\tenacity\__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\_api_client.py", line 1215, in _request_once
+    errors.APIError.raise_for_response(response)
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\errors.py", line 134, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\errors.py", line 159, in raise_error
+    raise ClientError(status_code, response_json, response)
+google.genai.errors.ClientError: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-flash-exp is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\main.py", line 253, in node_generate_sql
+    response = self.llm.invoke(prompt)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 2535, in invoke
+    return super().invoke(input, config, stop=stop, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 402, in invoke
+    self.generate_prompt(
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1149, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 958, in generate
+    self._generate_with_cache(
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1261, in _generate_with_cache
+    result = self._generate(
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 3051, in _generate
+    _handle_client_error(e, request)
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 145, in _handle_client_error
+    raise ChatGoogleGenerativeAIError(msg) from e
+langchain_google_genai.chat_models.ChatGoogleGenerativeAIError: Error calling model 'gemini-2.0-flash-exp' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-2.0-flash-exp is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+
+[2026-03-22 02:40:18] [INFO] Session database initialized
+[2026-03-22 02:40:20] [INFO] ✅ LLM initialized successfully with gemini-1.5-flash
+[2026-03-22 02:40:20] [INFO] Workflow graph built
+[2026-03-22 02:40:20] [INFO] ============================================================
+[2026-03-22 02:40:20] [INFO] 🚀 SALES AI ASSISTANT v4.0 - FIXED
+[2026-03-22 02:40:20] [INFO] ============================================================
+[2026-03-22 02:40:20] [INFO] Model: gemini-1.5-flash ✅
+[2026-03-22 02:40:20] [INFO] Database: sale.db
+[2026-03-22 02:40:20] [INFO] Server: http://localhost:8000
+[2026-03-22 02:40:20] [INFO] ============================================================
+[2026-03-22 02:40:30] [INFO] Session created: f73fcc3c...
+[2026-03-22 02:40:32] [INFO] Generating SQL for: What are the top 5 products by sales?...
+[2026-03-22 02:40:32] [ERROR] SQL Generation Error: Error calling model 'gemini-1.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+[2026-03-22 02:40:42] [INFO] Session created: db964b14...
+[2026-03-22 02:40:44] [INFO] Generating SQL for: Which clients have the highest volume?...
+[2026-03-22 02:40:44] [ERROR] SQL Generation Error: Error calling model 'gemini-1.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+[2026-03-22 02:40:54] [INFO] Session created: 0dcb81de...
+[2026-03-22 02:41:08] [INFO] Generating SQL for: count of rows...
+[2026-03-22 02:41:09] [ERROR] SQL Generation Error: Error calling model 'gemini-1.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+[2026-03-22 02:41:19] [INFO] Session created: cd9e2922...
+[2026-03-22 02:41:21] [INFO] Generating SQL for: Show me sales by brand for this month...
+[2026-03-22 02:41:21] [ERROR] SQL Generation Error: Error calling model 'gemini-1.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+[2026-03-22 02:42:05] [INFO] Session created: 3015e5b0...
+[2026-03-22 02:42:08] [INFO] Generating SQL for: Show me sales by brand for this month...
+[2026-03-22 02:42:08] [ERROR] SQL Generation Error: Error calling model 'gemini-1.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+[2026-03-22 09:46:10] [INFO] Session database initialized
+[2026-03-22 09:46:12] [INFO] ✅ LLM initialized successfully with gemini-1.5-flash
+[2026-03-22 09:46:12] [INFO] Workflow graph built
+[2026-03-22 09:46:13] [INFO] ============================================================
+[2026-03-22 09:46:13] [INFO] 🚀 SALES AI ASSISTANT v4.0 - FIXED
+[2026-03-22 09:46:13] [INFO] ============================================================
+[2026-03-22 09:46:13] [INFO] Model: gemini-1.5-flash ✅
+[2026-03-22 09:46:13] [INFO] Database: sale.db
+[2026-03-22 09:46:13] [INFO] Server: http://localhost:8000
+[2026-03-22 09:46:13] [INFO] ============================================================
+[2026-03-22 09:47:45] [INFO] Generating SQL for: hii tell me 10 product details...
+[2026-03-22 09:47:47] [ERROR] SQL Generation Error: Error calling model 'gemini-1.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+[2026-03-22 09:49:35] [INFO] Session created: fdd1d4fa...
+[2026-03-22 09:49:44] [INFO] Generating SQL for: hii...
+[2026-03-22 09:49:45] [ERROR] SQL Generation Error: Error calling model 'gemini-1.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+[2026-03-22 09:53:21] [INFO] Session created: 38d16623...
+[2026-03-22 09:53:26] [INFO] Generating SQL for: What are the top 5 products by sales?...
+[2026-03-22 09:53:26] [ERROR] SQL Generation Error: Error calling model 'gemini-1.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+[2026-03-22 09:54:32] [INFO]  Session database initialized
+[2026-03-22 09:54:34] [INFO]  ✅ LLM initialized successfully with gemini-1.5-flash
+[2026-03-22 09:54:34] [INFO]  Workflow graph built
+[2026-03-22 09:54:34] [INFO]  ============================================================
+[2026-03-22 09:54:34] [INFO]  🚀 SALES AI ASSISTANT v4.0 - FULLY DEBUGGED
+[2026-03-22 09:54:34] [INFO]  ============================================================
+[2026-03-22 09:54:34] [INFO]  Model: gemini-1.5-flash ✅
+[2026-03-22 09:54:34] [INFO]  Database: sale.db
+[2026-03-22 09:54:34] [INFO]  Server: http://localhost:8000
+[2026-03-22 09:54:34] [INFO]  ============================================================
+[2026-03-22 09:54:34] [INFO]  🐛 BUGS FIXED:
+[2026-03-22 09:54:34] [INFO]    ✅ Event loop (Python 3.10+ compatibility)
+[2026-03-22 09:54:34] [INFO]    ✅ Enhanced SQL injection prevention
+[2026-03-22 09:54:34] [INFO]    ✅ Input sanitization (prompt injection)
+[2026-03-22 09:54:34] [INFO]    ✅ Database connection scoping
+[2026-03-22 09:54:34] [INFO]    ✅ Request tracing & correlation
+[2026-03-22 09:54:34] [INFO]    ✅ Safe JSON serialization
+[2026-03-22 09:54:34] [INFO]    ✅ Improved error messages
+[2026-03-22 09:54:34] [INFO]  ============================================================
+[2026-03-22 09:55:26] [INFO] [873bbdab] Processing request: 3 product name...
+[2026-03-22 09:55:27] [INFO] [873bbdab] Generating SQL for: 3 product name...
+[2026-03-22 09:55:27] [ERROR] [873bbdab] ERROR: SQL Generation: Error calling model 'gemini-1.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+Traceback (most recent call last):
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 3047, in _generate
+    response: GenerateContentResponse = self.client.models.generate_content(
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\models.py", line 5864, in generate_content
+    response = self._generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\models.py", line 4526, in _generate_content
+    response = self._api_client.request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\_api_client.py", line 1402, in request
+    response = self._request(http_request, http_options, stream=False)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\_api_client.py", line 1236, in _request
+    return retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\tenacity\__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\tenacity\__init__.py", line 371, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\tenacity\__init__.py", line 393, in <lambda>
+    self._add_action_func(lambda rs: rs.outcome.result())
+                                     ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\tenacity\__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\_api_client.py", line 1215, in _request_once
+    errors.APIError.raise_for_response(response)
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\errors.py", line 134, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\errors.py", line 159, in raise_error
+    raise ClientError(status_code, response_json, response)
+google.genai.errors.ClientError: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\main.py", line 296, in node_generate_sql
+    response = self.llm.invoke(prompt)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 2535, in invoke
+    return super().invoke(input, config, stop=stop, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 402, in invoke
+    self.generate_prompt(
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1149, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 958, in generate
+    self._generate_with_cache(
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1261, in _generate_with_cache
+    result = self._generate(
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 3051, in _generate
+    _handle_client_error(e, request)
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 145, in _handle_client_error
+    raise ChatGoogleGenerativeAIError(msg) from e
+langchain_google_genai.chat_models.ChatGoogleGenerativeAIError: Error calling model 'gemini-1.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+
+[2026-03-22 09:55:27] [INFO] [873bbdab] History saved
+[2026-03-22 09:55:27] [ERROR] [873bbdab] Request failed with errors: ["SQL Generation: Error calling model 'gemini-1.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}"]
+[2026-03-22 09:56:08] [INFO]  Session database initialized
+[2026-03-22 09:56:10] [INFO]  ✅ LLM initialized successfully with gemini-1.5-flash
+[2026-03-22 09:56:10] [INFO]  Workflow graph built
+[2026-03-22 09:56:10] [INFO]  ============================================================
+[2026-03-22 09:56:10] [INFO]  🚀 SALES AI ASSISTANT v4.0 - FULLY DEBUGGED
+[2026-03-22 09:56:10] [INFO]  ============================================================
+[2026-03-22 09:56:10] [INFO]  Model: gemini-1.5-flash ✅
+[2026-03-22 09:56:10] [INFO]  Database: sale.db
+[2026-03-22 09:56:10] [INFO]  Server: http://localhost:8000
+[2026-03-22 09:56:10] [INFO]  ============================================================
+[2026-03-22 09:56:10] [INFO]  🐛 BUGS FIXED:
+[2026-03-22 09:56:10] [INFO]    ✅ Event loop (Python 3.10+ compatibility)
+[2026-03-22 09:56:10] [INFO]    ✅ Enhanced SQL injection prevention
+[2026-03-22 09:56:10] [INFO]    ✅ Input sanitization (prompt injection)
+[2026-03-22 09:56:10] [INFO]    ✅ Database connection scoping
+[2026-03-22 09:56:10] [INFO]    ✅ Request tracing & correlation
+[2026-03-22 09:56:10] [INFO]    ✅ Safe JSON serialization
+[2026-03-22 09:56:10] [INFO]    ✅ Improved error messages
+[2026-03-22 09:56:10] [INFO]  ============================================================
+[2026-03-22 09:56:24] [INFO] [3bb1ff2d] Processing request: 3 product name...
+[2026-03-22 09:56:25] [INFO] [3bb1ff2d] Generating SQL for: 3 product name...
+[2026-03-22 09:56:25] [ERROR] [3bb1ff2d] ERROR: SQL Generation: Error calling model 'gemini-1.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+Traceback (most recent call last):
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 3047, in _generate
+    response: GenerateContentResponse = self.client.models.generate_content(
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\models.py", line 5864, in generate_content
+    response = self._generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\models.py", line 4526, in _generate_content
+    response = self._api_client.request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\_api_client.py", line 1402, in request
+    response = self._request(http_request, http_options, stream=False)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\_api_client.py", line 1236, in _request
+    return retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\tenacity\__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\tenacity\__init__.py", line 371, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\tenacity\__init__.py", line 393, in <lambda>
+    self._add_action_func(lambda rs: rs.outcome.result())
+                                     ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\tenacity\__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\_api_client.py", line 1215, in _request_once
+    errors.APIError.raise_for_response(response)
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\errors.py", line 134, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\errors.py", line 159, in raise_error
+    raise ClientError(status_code, response_json, response)
+google.genai.errors.ClientError: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\main.py", line 296, in node_generate_sql
+    response = self.llm.invoke(prompt)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 2535, in invoke
+    return super().invoke(input, config, stop=stop, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 402, in invoke
+    self.generate_prompt(
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1149, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 958, in generate
+    self._generate_with_cache(
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1261, in _generate_with_cache
+    result = self._generate(
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 3051, in _generate
+    _handle_client_error(e, request)
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 145, in _handle_client_error
+    raise ChatGoogleGenerativeAIError(msg) from e
+langchain_google_genai.chat_models.ChatGoogleGenerativeAIError: Error calling model 'gemini-1.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+
+[2026-03-22 09:56:25] [INFO] [3bb1ff2d] History saved
+[2026-03-22 09:56:25] [ERROR] [3bb1ff2d] Request failed with errors: ["SQL Generation: Error calling model 'gemini-1.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}"]
+[2026-03-22 09:56:34] [INFO] [4c117290] Processing request: 3 product name...
+[2026-03-22 09:56:35] [INFO] [4c117290] Generating SQL for: 3 product name...
+[2026-03-22 09:56:36] [ERROR] [4c117290] ERROR: SQL Generation: Error calling model 'gemini-1.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+Traceback (most recent call last):
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 3047, in _generate
+    response: GenerateContentResponse = self.client.models.generate_content(
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\models.py", line 5864, in generate_content
+    response = self._generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\models.py", line 4526, in _generate_content
+    response = self._api_client.request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\_api_client.py", line 1402, in request
+    response = self._request(http_request, http_options, stream=False)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\_api_client.py", line 1236, in _request
+    return retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\tenacity\__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\tenacity\__init__.py", line 371, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\tenacity\__init__.py", line 393, in <lambda>
+    self._add_action_func(lambda rs: rs.outcome.result())
+                                     ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\tenacity\__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\_api_client.py", line 1215, in _request_once
+    errors.APIError.raise_for_response(response)
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\errors.py", line 134, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\errors.py", line 159, in raise_error
+    raise ClientError(status_code, response_json, response)
+google.genai.errors.ClientError: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\main.py", line 296, in node_generate_sql
+    response = self.llm.invoke(prompt)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 2535, in invoke
+    return super().invoke(input, config, stop=stop, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 402, in invoke
+    self.generate_prompt(
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1149, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 958, in generate
+    self._generate_with_cache(
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1261, in _generate_with_cache
+    result = self._generate(
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 3051, in _generate
+    _handle_client_error(e, request)
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 145, in _handle_client_error
+    raise ChatGoogleGenerativeAIError(msg) from e
+langchain_google_genai.chat_models.ChatGoogleGenerativeAIError: Error calling model 'gemini-1.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+
+[2026-03-22 09:56:36] [INFO] [4c117290] History saved
+[2026-03-22 09:56:36] [ERROR] [4c117290] Request failed with errors: ["SQL Generation: Error calling model 'gemini-1.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}"]
+[2026-03-22 09:56:45] [INFO] [148c3541] Processing request: 3 product name...
+[2026-03-22 09:56:45] [INFO] [148c3541] Generating SQL for: 3 product name...
+[2026-03-22 09:56:46] [ERROR] [148c3541] ERROR: SQL Generation: Error calling model 'gemini-1.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+Traceback (most recent call last):
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 3047, in _generate
+    response: GenerateContentResponse = self.client.models.generate_content(
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\models.py", line 5864, in generate_content
+    response = self._generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\models.py", line 4526, in _generate_content
+    response = self._api_client.request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\_api_client.py", line 1402, in request
+    response = self._request(http_request, http_options, stream=False)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\_api_client.py", line 1236, in _request
+    return retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\tenacity\__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\tenacity\__init__.py", line 371, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\tenacity\__init__.py", line 393, in <lambda>
+    self._add_action_func(lambda rs: rs.outcome.result())
+                                     ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\tenacity\__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\_api_client.py", line 1215, in _request_once
+    errors.APIError.raise_for_response(response)
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\errors.py", line 134, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\errors.py", line 159, in raise_error
+    raise ClientError(status_code, response_json, response)
+google.genai.errors.ClientError: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\main.py", line 296, in node_generate_sql
+    response = self.llm.invoke(prompt)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 2535, in invoke
+    return super().invoke(input, config, stop=stop, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 402, in invoke
+    self.generate_prompt(
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1149, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 958, in generate
+    self._generate_with_cache(
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1261, in _generate_with_cache
+    result = self._generate(
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 3051, in _generate
+    _handle_client_error(e, request)
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 145, in _handle_client_error
+    raise ChatGoogleGenerativeAIError(msg) from e
+langchain_google_genai.chat_models.ChatGoogleGenerativeAIError: Error calling model 'gemini-1.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+
+[2026-03-22 09:56:46] [INFO] [148c3541] History saved
+[2026-03-22 09:56:46] [ERROR] [148c3541] Request failed with errors: ["SQL Generation: Error calling model 'gemini-1.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}"]
+[2026-03-22 10:15:43] [INFO]  Session database initialized
+[2026-03-22 10:15:46] [INFO]  ✅ LLM initialized successfully with gemini-1.5-flash
+[2026-03-22 10:15:46] [INFO]  Workflow graph built
+[2026-03-22 10:16:10] [INFO]  Session database initialized
+[2026-03-22 10:16:12] [INFO]  ✅ LLM initialized successfully with gemini-1.5-flash
+[2026-03-22 10:16:12] [INFO]  Workflow graph built
+[2026-03-22 10:16:12] [INFO]  ============================================================
+[2026-03-22 10:16:12] [INFO]  🚀 SALES AI ASSISTANT v4.0 - FULLY DEBUGGED
+[2026-03-22 10:16:12] [INFO]  ============================================================
+[2026-03-22 10:16:12] [INFO]  Model: gemini-1.5-flash ✅
+[2026-03-22 10:16:12] [INFO]  Database: sale.db
+[2026-03-22 10:16:12] [INFO]  Server: http://localhost:8000
+[2026-03-22 10:16:12] [INFO]  ============================================================
+[2026-03-22 10:16:12] [INFO]  🐛 BUGS FIXED:
+[2026-03-22 10:16:12] [INFO]    ✅ Event loop (Python 3.10+ compatibility)
+[2026-03-22 10:16:12] [INFO]    ✅ Enhanced SQL injection prevention
+[2026-03-22 10:16:12] [INFO]    ✅ Input sanitization (prompt injection)
+[2026-03-22 10:16:12] [INFO]    ✅ Database connection scoping
+[2026-03-22 10:16:12] [INFO]    ✅ Request tracing & correlation
+[2026-03-22 10:16:12] [INFO]    ✅ Safe JSON serialization
+[2026-03-22 10:16:12] [INFO]    ✅ Improved error messages
+[2026-03-22 10:16:12] [INFO]  ============================================================
+[2026-03-22 10:16:51] [INFO] [31958b12] Processing request: hii tell me 6 product name...
+[2026-03-22 10:16:52] [INFO] [31958b12] Generating SQL for: hii tell me 6 product name...
+[2026-03-22 10:16:53] [INFO] [31958b12] SQL generated: SELECT material_description FROM sales LIMIT 6...
+[2026-03-22 10:16:53] [INFO] [31958b12] Validating SQL...
+[2026-03-22 10:16:53] [INFO] [31958b12] SQL validated successfully
+[2026-03-22 10:16:53] [INFO] [31958b12] Executing query...
+[2026-03-22 10:16:53] [INFO] [31958b12] Query executed: 6 rows
+[2026-03-22 10:16:53] [INFO] [31958b12] Generating insights...
+[2026-03-22 10:17:30] [ERROR] [31958b12] ERROR: Insights: Error calling model 'gemini-2.5-flash-lite' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash-lite\nPlease retry in 33.212869032s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-lite'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '33s'}]}}
+[2026-03-22 10:17:30] [INFO] [31958b12] History saved
+[2026-03-22 10:17:30] [ERROR] [31958b12] Request failed with errors: ["Insights: Error calling model 'gemini-2.5-flash-lite' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash-lite\\nPlease retry in 33.212869032s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-lite'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '33s'}]}}"]
+[2026-03-22 10:18:43] [INFO]  Session created: 14347558...
+[2026-03-22 10:18:44] [INFO] [6ac1747a] Processing request: Show me sales by brand for this month...
+[2026-03-22 10:18:45] [INFO] [6ac1747a] Generating SQL for: Show me sales by brand for this month...
+[2026-03-22 10:18:51] [INFO] [6ac1747a] SQL generated: SELECT brand, SUM(net_sales) FROM sales WHERE period = 'this month' GROUP BY bra...
+[2026-03-22 10:18:51] [INFO] [6ac1747a] Validating SQL...
+[2026-03-22 10:18:51] [INFO] [6ac1747a] SQL validated successfully
+[2026-03-22 10:18:51] [INFO] [6ac1747a] Executing query...
+[2026-03-22 10:18:51] [INFO] [6ac1747a] Query executed: 0 rows
+[2026-03-22 10:18:51] [INFO] [6ac1747a] Generating insights...
+[2026-03-22 10:19:28] [ERROR] [6ac1747a] ERROR: Insights: Error calling model 'gemini-2.5-flash-lite' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash-lite\nPlease retry in 34.55209279s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-lite'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '34s'}]}}
+[2026-03-22 10:19:29] [INFO] [6ac1747a] History saved
+[2026-03-22 10:19:29] [ERROR] [6ac1747a] Request failed with errors: ["Insights: Error calling model 'gemini-2.5-flash-lite' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash-lite\\nPlease retry in 34.55209279s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-lite'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '34s'}]}}"]
+[2026-03-22 10:24:10] [INFO]  Session created: 33de0b6e...
+[2026-03-22 10:24:11] [INFO] [37c4bd4a] Processing request: Which clients have the highest volume?...
+[2026-03-22 10:24:11] [INFO] [37c4bd4a] Generating SQL for: Which clients have the highest volume?...
+[2026-03-22 10:24:17] [INFO] [37c4bd4a] SQL generated: SELECT client, SUM(volume) FROM sales GROUP BY client ORDER BY SUM(volume) DESC ...
+[2026-03-22 10:24:17] [INFO] [37c4bd4a] Validating SQL...
+[2026-03-22 10:24:17] [INFO] [37c4bd4a] SQL validated successfully
+[2026-03-22 10:24:17] [INFO] [37c4bd4a] Executing query...
+[2026-03-22 10:24:17] [INFO] [37c4bd4a] Query executed: 1 rows
+[2026-03-22 10:24:17] [INFO] [37c4bd4a] Generating insights...
+[2026-03-22 10:24:28] [INFO] [37c4bd4a] Insights generated
+[2026-03-22 10:24:28] [INFO] [37c4bd4a] History saved
+[2026-03-22 10:24:28] [INFO] [37c4bd4a] Request completed successfully
+[2026-03-22 10:27:51] [INFO]  Session created: 796e0adf...
+[2026-03-22 10:27:51] [INFO] [c4537d9c] Processing request: Show me sales by brand for this month...
+[2026-03-22 10:27:52] [INFO] [c4537d9c] Generating SQL for: Show me sales by brand for this month...
+[2026-03-22 10:28:30] [ERROR] [c4537d9c] ERROR: SQL Generation: Error calling model 'gemini-2.5-flash-lite' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash-lite\nPlease retry in 33.368522181s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-lite'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '33s'}]}}
+Traceback (most recent call last):
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 3047, in _generate
+    response: GenerateContentResponse = self.client.models.generate_content(
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\models.py", line 5864, in generate_content
+    response = self._generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\models.py", line 4526, in _generate_content
+    response = self._api_client.request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\_api_client.py", line 1402, in request
+    response = self._request(http_request, http_options, stream=False)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\_api_client.py", line 1236, in _request
+    return retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\tenacity\__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\tenacity\__init__.py", line 371, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\tenacity\__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\tenacity\__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\tenacity\__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\_api_client.py", line 1215, in _request_once
+    errors.APIError.raise_for_response(response)
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\errors.py", line 134, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\errors.py", line 159, in raise_error
+    raise ClientError(status_code, response_json, response)
+google.genai.errors.ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash-lite\nPlease retry in 33.368522181s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-lite'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '33s'}]}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\main.py", line 296, in node_generate_sql
+    response = self.llm.invoke(prompt)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 2535, in invoke
+    return super().invoke(input, config, stop=stop, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 402, in invoke
+    self.generate_prompt(
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1149, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 958, in generate
+    self._generate_with_cache(
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1261, in _generate_with_cache
+    result = self._generate(
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 3051, in _generate
+    _handle_client_error(e, request)
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 145, in _handle_client_error
+    raise ChatGoogleGenerativeAIError(msg) from e
+langchain_google_genai.chat_models.ChatGoogleGenerativeAIError: Error calling model 'gemini-2.5-flash-lite' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash-lite\nPlease retry in 33.368522181s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-lite'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '33s'}]}}
+
+[2026-03-22 10:28:30] [INFO] [c4537d9c] History saved
+[2026-03-22 10:28:30] [ERROR] [c4537d9c] Request failed with errors: ["SQL Generation: Error calling model 'gemini-2.5-flash-lite' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash-lite\\nPlease retry in 33.368522181s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-lite'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '33s'}]}}"]
+[2026-03-22 10:30:53] [INFO]  Session created: 8e14ccaf...
+[2026-03-22 10:30:54] [INFO] [a85fbf38] Processing request: What are the top 5 products by sales?...
+[2026-03-22 10:30:55] [INFO] [a85fbf38] Generating SQL for: What are the top 5 products by sales?...
+[2026-03-22 10:30:56] [INFO] [a85fbf38] SQL generated: SELECT material_description, SUM(net_sales) AS total_sales FROM sales GROUP BY m...
+[2026-03-22 10:30:56] [INFO] [a85fbf38] Validating SQL...
+[2026-03-22 10:30:56] [INFO] [a85fbf38] SQL validated successfully
+[2026-03-22 10:30:56] [INFO] [a85fbf38] Executing query...
+[2026-03-22 10:30:56] [INFO] [a85fbf38] Query executed: 5 rows
+[2026-03-22 10:30:56] [INFO] [a85fbf38] Generating insights...
+[2026-03-22 10:31:31] [ERROR] [a85fbf38] ERROR: Insights: Error calling model 'gemini-2.5-flash-lite' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash-lite\nPlease retry in 31.960790982s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash-lite', 'location': 'global'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '31s'}]}}
+[2026-03-22 10:31:31] [INFO] [a85fbf38] History saved
+[2026-03-22 10:31:31] [ERROR] [a85fbf38] Request failed with errors: ["Insights: Error calling model 'gemini-2.5-flash-lite' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash-lite\\nPlease retry in 31.960790982s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash-lite', 'location': 'global'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '31s'}]}}"]
+[2026-03-22 10:35:05] [INFO] [4eff7bdf] Processing request: hii...
+[2026-03-22 10:35:06] [INFO] [4eff7bdf] Generating SQL for: hii...
+[2026-03-22 10:35:41] [ERROR] [4eff7bdf] ERROR: SQL Generation: Error calling model 'gemini-2.5-flash-lite' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash-lite\nPlease retry in 21.759457322s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-lite'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '21s'}]}}
+Traceback (most recent call last):
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 3047, in _generate
+    response: GenerateContentResponse = self.client.models.generate_content(
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\models.py", line 5864, in generate_content
+    response = self._generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\models.py", line 4526, in _generate_content
+    response = self._api_client.request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\_api_client.py", line 1402, in request
+    response = self._request(http_request, http_options, stream=False)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\_api_client.py", line 1236, in _request
+    return retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\tenacity\__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\tenacity\__init__.py", line 371, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\tenacity\__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\tenacity\__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\tenacity\__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\_api_client.py", line 1215, in _request_once
+    errors.APIError.raise_for_response(response)
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\errors.py", line 134, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\google\genai\errors.py", line 159, in raise_error
+    raise ClientError(status_code, response_json, response)
+google.genai.errors.ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash-lite\nPlease retry in 21.759457322s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-lite'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '21s'}]}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\main.py", line 296, in node_generate_sql
+    logger.log(f"Generating SQL for: {state['question'][:50]}...", "INFO", request_id)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 2535, in invoke
+    return super().invoke(input, config, stop=stop, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 402, in invoke
+    self.generate_prompt(
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1149, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 958, in generate
+    self._generate_with_cache(
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1261, in _generate_with_cache
+    result = self._generate(
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 3051, in _generate
+    _handle_client_error(e, request)
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 145, in _handle_client_error
+    raise ChatGoogleGenerativeAIError(msg) from e
+langchain_google_genai.chat_models.ChatGoogleGenerativeAIError: Error calling model 'gemini-2.5-flash-lite' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash-lite\nPlease retry in 21.759457322s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-lite'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '21s'}]}}
+
+[2026-03-22 10:35:41] [INFO] [4eff7bdf] History saved
+[2026-03-22 10:35:41] [ERROR] [4eff7bdf] Request failed with errors: ["SQL Generation: Error calling model 'gemini-2.5-flash-lite' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash-lite\\nPlease retry in 21.759457322s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-lite'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '21s'}]}}"]
+[2026-03-22 10:37:10] [INFO]  Session database initialized
+[2026-03-22 10:37:10] [ERROR]  ❌ LLM initialization failed: Could not import huggingface_hub python package. Please install it with `pip install huggingface_hub`.
+[2026-03-22 10:37:46] [INFO]  Session database initialized
+[2026-03-22 10:37:49] [INFO]  ✅ LLM initialized successfully with gemini-1.5-flash
+[2026-03-22 10:37:49] [INFO]  Workflow graph built
+[2026-03-22 10:37:49] [INFO]  ============================================================
+[2026-03-22 10:37:49] [INFO]  🚀 SALES AI ASSISTANT v4.0 - FULLY DEBUGGED
+[2026-03-22 10:37:49] [INFO]  ============================================================
+[2026-03-22 10:37:49] [INFO]  Model: gemini-1.5-flash ✅
+[2026-03-22 10:37:49] [INFO]  Database: sale.db
+[2026-03-22 10:37:49] [INFO]  Server: http://localhost:8000
+[2026-03-22 10:37:49] [INFO]  ============================================================
+[2026-03-22 10:37:49] [INFO]  🐛 BUGS FIXED:
+[2026-03-22 10:37:49] [INFO]    ✅ Event loop (Python 3.10+ compatibility)
+[2026-03-22 10:37:49] [INFO]    ✅ Enhanced SQL injection prevention
+[2026-03-22 10:37:49] [INFO]    ✅ Input sanitization (prompt injection)
+[2026-03-22 10:37:49] [INFO]    ✅ Database connection scoping
+[2026-03-22 10:37:49] [INFO]    ✅ Request tracing & correlation
+[2026-03-22 10:37:49] [INFO]    ✅ Safe JSON serialization
+[2026-03-22 10:37:49] [INFO]    ✅ Improved error messages
+[2026-03-22 10:37:49] [INFO]  ============================================================
+[2026-03-22 10:38:01] [INFO] [af4c8963] Processing request: hii...
+[2026-03-22 10:38:02] [INFO] [af4c8963] Generating SQL for: hii...
+[2026-03-22 10:38:02] [ERROR] [af4c8963] ERROR: SQL Generation: 'InferenceClient' object has no attribute 'post'
+Traceback (most recent call last):
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\main.py", line 302, in node_generate_sql
+    response = self.llm.invoke(prompt)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\llms.py", line 380, in invoke
+    self.generate_prompt(
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\llms.py", line 791, in generate_prompt
+    return self.generate(prompt_strings, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\llms.py", line 1013, in generate
+    return self._generate_helper(
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\llms.py", line 817, in _generate_helper
+    self._generate(
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\llms.py", line 1507, in _generate
+    self._call(prompt, stop=stop, run_manager=run_manager, **kwargs)
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_community\llms\huggingface_hub.py", line 138, in _call
+    response = self.client.post(
+               ^^^^^^^^^^^^^^^^
+AttributeError: 'InferenceClient' object has no attribute 'post'
+
+[2026-03-22 10:38:02] [INFO] [af4c8963] History saved
+[2026-03-22 10:38:02] [ERROR] [af4c8963] Request failed with errors: ["SQL Generation: 'InferenceClient' object has no attribute 'post'"]
+[2026-03-22 10:38:52] [INFO]  Session created: 9231484f...
+[2026-03-22 10:38:53] [INFO] [4c40475a] Processing request: What are the top 5 products by sales?...
+[2026-03-22 10:38:54] [INFO] [4c40475a] Generating SQL for: What are the top 5 products by sales?...
+[2026-03-22 10:38:54] [ERROR] [4c40475a] ERROR: SQL Generation: 'InferenceClient' object has no attribute 'post'
+Traceback (most recent call last):
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\main.py", line 302, in node_generate_sql
+    response = self.llm.invoke(prompt)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\llms.py", line 380, in invoke
+    self.generate_prompt(
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\llms.py", line 791, in generate_prompt
+    return self.generate(prompt_strings, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\llms.py", line 1013, in generate
+    return self._generate_helper(
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\llms.py", line 817, in _generate_helper
+    self._generate(
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\llms.py", line 1507, in _generate
+    self._call(prompt, stop=stop, run_manager=run_manager, **kwargs)
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_community\llms\huggingface_hub.py", line 138, in _call
+    response = self.client.post(
+               ^^^^^^^^^^^^^^^^
+AttributeError: 'InferenceClient' object has no attribute 'post'
+
+[2026-03-22 10:38:54] [INFO] [4c40475a] History saved
+[2026-03-22 10:38:54] [ERROR] [4c40475a] Request failed with errors: ["SQL Generation: 'InferenceClient' object has no attribute 'post'"]
+[2026-03-22 10:38:56] [INFO]  Session created: 020cd4a5...
+[2026-03-22 10:38:57] [INFO] [047ee606] Processing request: Which clients have the highest volume?...
+[2026-03-22 10:38:58] [INFO] [047ee606] Generating SQL for: Which clients have the highest volume?...
+[2026-03-22 10:38:58] [ERROR] [047ee606] ERROR: SQL Generation: 'InferenceClient' object has no attribute 'post'
+Traceback (most recent call last):
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\main.py", line 302, in node_generate_sql
+    response = self.llm.invoke(prompt)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\llms.py", line 380, in invoke
+    self.generate_prompt(
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\llms.py", line 791, in generate_prompt
+    return self.generate(prompt_strings, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\llms.py", line 1013, in generate
+    return self._generate_helper(
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\llms.py", line 817, in _generate_helper
+    self._generate(
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\llms.py", line 1507, in _generate
+    self._call(prompt, stop=stop, run_manager=run_manager, **kwargs)
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_community\llms\huggingface_hub.py", line 138, in _call
+    response = self.client.post(
+               ^^^^^^^^^^^^^^^^
+AttributeError: 'InferenceClient' object has no attribute 'post'
+
+[2026-03-22 10:38:58] [INFO] [047ee606] History saved
+[2026-03-22 10:38:58] [ERROR] [047ee606] Request failed with errors: ["SQL Generation: 'InferenceClient' object has no attribute 'post'"]
+[2026-03-22 10:44:15] [INFO]  Session database initialized
+[2026-03-22 10:44:18] [INFO]  ✅ LLM initialized successfully with gemini-1.5-flash
+[2026-03-22 10:44:18] [INFO]  Workflow graph built
+[2026-03-22 10:44:18] [INFO]  ============================================================
+[2026-03-22 10:44:18] [INFO]  🚀 SALES AI ASSISTANT v4.0 - FULLY DEBUGGED
+[2026-03-22 10:44:18] [INFO]  ============================================================
+[2026-03-22 10:44:18] [INFO]  Model: gemini-1.5-flash ✅
+[2026-03-22 10:44:18] [INFO]  Database: sale.db
+[2026-03-22 10:44:18] [INFO]  Server: http://localhost:8000
+[2026-03-22 10:44:18] [INFO]  ============================================================
+[2026-03-22 10:44:18] [INFO]  🐛 BUGS FIXED:
+[2026-03-22 10:44:18] [INFO]    ✅ Event loop (Python 3.10+ compatibility)
+[2026-03-22 10:44:18] [INFO]    ✅ Enhanced SQL injection prevention
+[2026-03-22 10:44:18] [INFO]    ✅ Input sanitization (prompt injection)
+[2026-03-22 10:44:18] [INFO]    ✅ Database connection scoping
+[2026-03-22 10:44:18] [INFO]    ✅ Request tracing & correlation
+[2026-03-22 10:44:18] [INFO]    ✅ Safe JSON serialization
+[2026-03-22 10:44:18] [INFO]    ✅ Improved error messages
+[2026-03-22 10:44:18] [INFO]  ============================================================
+[2026-03-22 10:44:34] [INFO]  Session created: 94de4a41...
+[2026-03-22 10:44:36] [INFO] [a5cb7713] Processing request: Which clients have the highest volume?...
+[2026-03-22 10:44:37] [INFO] [a5cb7713] Generating SQL for: Which clients have the highest volume?...
+[2026-03-22 10:44:41] [ERROR] [a5cb7713] ERROR: SQL Generation: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+Traceback (most recent call last):
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\main.py", line 308, in node_generate_sql
+    response = self.llm.invoke(prompt)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 402, in invoke
+    self.generate_prompt(
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1149, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 958, in generate
+    self._generate_with_cache(
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1261, in _generate_with_cache
+    result = self._generate(
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_openai\chat_models\base.py", line 1492, in _generate
+    _handle_openai_api_error(e)
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\langchain_openai\chat_models\base.py", line 1487, in _generate
+    raw_response = self.client.with_raw_response.create(**payload)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\openai\_legacy_response.py", line 367, in wrapped
+    return cast(LegacyAPIResponse[R], func(*args, **kwargs))
+                                      ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\openai\_utils\_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\openai\resources\chat\completions\completions.py", line 1211, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\openai\_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Akshay\OneDrive\tutorial\New_Sql_test\backend\venv\Lib\site-packages\openai\_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+
+[2026-03-22 10:44:41] [INFO] [a5cb7713] History saved
+[2026-03-22 10:44:41] [ERROR] [a5cb7713] Request failed with errors: ["SQL Generation: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}"]
+[2026-03-22 10:44:58] [INFO]  Session created: 98c682a8...
